@@ -40,16 +40,6 @@ I like owning quality end to end: from test planning and bug reports to automati
 
 ---
 
-## 🌍 Open Source
-
-**[Flisk](https://github.com/flisk-sh/flisk)** (local dev environment CLI) · **10 merged PRs** · Hall of Fame contributor · highest rank **5 kyu**
-
-- Added unit and integration tests for CLI utilities, such as host port planning for concurrent projects
-- Wrote and corrected user docs (FAQ, troubleshooting) so they match what the code actually does
-- Worked through maintainer and automated code review (DCO sign-off, CodeRabbit, CI)
-
----
-
 ## 🛠️ Tech Stack
 
 **Testing**
